@@ -8,4 +8,7 @@ authors: ["Althaber, A.", "Brüggemann, S."]
 publication_types: ["journal_article"]
 publication: "*Social Psychology*. Special issue “Radicalizing Elections”, edited by T. Rothmund, E. Walther & O. Christ"
 areas: [wealth]
+links:
+  - name: "Preprint"
+    url: "https://osf.io/preprints/socarxiv/brwmz"
 ---
